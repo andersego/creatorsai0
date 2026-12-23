@@ -1,0 +1,37 @@
+La Universidad de Granada ha publicado un estudio en PLOS Digital Health con un hallazgo que debería preocuparnos a todos.
+
+Más de 200 médicos en activo, con una media de 12 años de experiencia, interactuaron con un sistema de IA que clasificaba pacientes según su respuesta a un tratamiento.
+
+La IA se equivocaba. Los dos grupos de pacientes tenían exactamente las mismas probabilidades de recuperarse.
+
+Pero los médicos confiaron en la clasificación errónea.
+
+Y no lo detectaron.
+
+Ni siquiera cuando los datos de evolución de los pacientes mostraban que la IA estaba fallando.
+
+En el segundo experimento, la mayoría ni siquiera se dio cuenta de que el tratamiento era completamente ineficaz.
+
+Esto se llama sesgo de autoridad de la máquina.
+
+Cuando una IA opina, el humano deja de pensar.
+
+No es pereza. No es falta de formación. Es un sesgo cognitivo documentado: la información generada por un algoritmo pesa más que la evidencia que tenemos delante, aunque seamos expertos en la materia.
+
+Y aquí está el problema real.
+
+Llevamos años discutiendo si la IA va a sustituir a los médicos, a los abogados, a los ingenieros. Pero el estudio de la UGR, la UPV/EHU y Deusto sugiere una pregunta más incómoda:
+
+¿Y si el peligro no es que la IA nos quite el trabajo, sino que deje de pensar quien lo hace?
+
+La supervisión humana en diagnósticos asistidos no puede ser un check box. No basta con que un humano firme lo que la IA recomienda. Necesitamos sistemas diseñados para que el profesional mantenga el criterio, protocolos que obliguen a contrastar y una formación que enseñe a detectar cuándo el algoritmo está alucinando.
+
+El estudio se publica justo cuando la integración de IA en sanidad se acelera en España y Europa. No para frenarla, sino para que no repitamos los errores de otros sectores donde la automatización llegó antes que la comprensión de sus límites.
+
+Si te interesa cómo la IA está cambiando la toma de decisiones en profesiones de alto riesgo, reacciona a esta publicación para que sigamos explorando este ángulo.
+
+Yo soy Ander Sepúlveda: construyo sistemas inteligentes que usan datos audiovisuales y escribo sobre lo que aprendo haciéndolo.
+
+Fuente: PLOS Digital Health / UGR, 23-dic-2026
+
+#IA #SaludDigital #HumanAgency
